@@ -7,6 +7,7 @@
 
 ### 📊 Meine Projekte
 - **[Spain Budget Expert 2026](https://github.com/shinelife1/Spanien-Budget-Rechner)**: Ein interaktives Dashboard zur Budgetplanung mit Live-Zeit und JSON-Speicherung.
+- **[Spain learning for beginners 2026](https://github.com/shinelife1/Spanisch-Lernen/tree/main)**: Ein Programm womit man Spanische Vokabeln/Sätze lernen kann.
 
 ### 🛠 Tech-Stack
 ![Python](https://shields.io)
